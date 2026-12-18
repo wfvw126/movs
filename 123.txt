@@ -1,0 +1,6 @@
+http://45.65.190.102:5000/api/device.php?action=register
+
+http://45.65.190.102/mytv.php?id=1
+
+
+https://gh-proxy.org/https://raw.githubusercontent.com/wfvw126/movs/main/data.txt
